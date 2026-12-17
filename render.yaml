@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: po3-fortune
+    runtime: python
+    plan: free
+    region: singapore
+    buildCommand: echo "No dependencies to install"
+    startCommand: python app.py
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.7"
